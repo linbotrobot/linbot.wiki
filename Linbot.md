@@ -1,8 +1,8 @@
 Welcome to the linbot wiki!
 
 Installation 
-# run the python web server
+* run the python web server
 `sudo nano /etc/profile`
-Add:
+Add:  
 "cd /home/pi/linbot/web
 python ./httpServer.py &"
