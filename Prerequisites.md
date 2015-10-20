@@ -14,6 +14,7 @@ Uncomment:
     security = user  
 
 Add samba password:  
+
     sudo smbpasswd -a pi  
 
 Configure samba share  
