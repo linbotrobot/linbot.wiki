@@ -1,8 +1,8 @@
-Change raspberry password  
+# Change raspberry password  
 
     passwd
 
-Install samba server  
+# Install samba server  
 
     sudo apt-get install samba samba-common-bin
 
