@@ -2,6 +2,11 @@
 
     passwd
 
+# configure wlan 
+
+sudo nano /etc/network/interfaces  
+
+
 # Install samba server  
 
     sudo apt-get install samba samba-common-bin
