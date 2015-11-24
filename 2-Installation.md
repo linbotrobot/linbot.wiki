@@ -3,3 +3,5 @@
 Add:  
 "cd /home/pi/linbot/web  
 python ./httpServer.py &"  
+
+`sudo aptitude install mpd mpc alsa-utils`  
