@@ -5,3 +5,10 @@ Add:
 python ./httpServer.py &"  
 
 `sudo aptitude install mpd mpc alsa-utils`  
+
+Install web server
+
+Change permissions on www folder
+`sudo chown www-data:www-data /var/www`
+`sudo chmod 775 /var/www`
+`sudo usermod -a -G www-data pi`
