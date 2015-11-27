@@ -19,6 +19,6 @@ Add cgi-bin folder and change owner and group to www-data
 `sudo nano /etc/lighttpd/lighttpd.conf`  
 Add "mod_cgi"  
 Add at the end of the file:  
-`$HTTP["url"] =~ "^/cgi-bin/" {
-    cgi.assign = (".py" => "/usr/bin/python")
+`$HTTP["url"] =~ "^/cgi-bin/" {  
+    cgi.assign = (".py" => "/usr/bin/python")  
 }`
