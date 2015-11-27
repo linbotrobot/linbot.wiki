@@ -14,3 +14,11 @@ Change permissions on www folder for pi user
 `sudo chown www-data:www-data /var/www`  
 `sudo chmod 775 /var/www`  
 `sudo usermod -a -G www-data pi`  
+
+Add cgi-bin folder and change owner and group to www-data  
+`sudo nano /etc/lighttpd/lighttpd.conf`  
+Add "mod_cgi"  
+Add at the end of the file:  
+`$HTTP["url"] =~ "^/cgi-bin/" {
+    cgi.assign = (".py" => "/usr/bin/python")
+}`
